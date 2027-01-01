@@ -1,58 +1,406 @@
 {
  "link_nop_video": "https://oppothanhbinh.com/",
  "video_huong_dan": "",
- "bai": [
+ "ky_nang": [
+  "Hình ảnh",
+  "Giọng nói",
+  "Mở đầu",
+  "Hiểu người xem",
+  "Tư vấn",
+  "Kể chuyện"
+ ],
+ "khong_nen": [
+  "Không quay rõ mặt, tin nhắn, số điện thoại của khách khi chưa được đồng ý.",
+  "Không nói giá, khuyến mãi khi shop chưa xác nhận.",
+  "Không so sánh hay chê hãng khác.",
+  "Không đưa tin sản phẩm chưa công bố."
+ ],
+ "chang": [
   {
-   "ma": "A",
-   "ten": "Thiết kế mèo 3D",
-   "tu": "2027-01-03",
-   "den": "2027-01-10",
-   "hashtag": [
-    "VNOPPORENO17",
-    "VNOPPORENO17CHALLENGE",
-    "VNCOLOROS17",
-    "THIETKEMEO3D"
-   ],
-   "kich_ban": "kich-ban-A.json"
+   "ten": "Lên hình tự nhiên",
+   "muc": "Quay được, nghe rõ, nhìn vào ống kính mà không ngại.",
+   "bai": [
+    {
+     "ten": "Giới thiệu mình trong 20 giây",
+     "ky_nang": "Hình ảnh",
+     "dat": "Mắt nhìn vào ống kính ít nhất nửa video.",
+     "hook": "Chào mọi người, mình là {ten}, làm ở {shop} nè!",
+     "nhip": [
+      "Chào và nói tên.",
+      "Kể một việc bạn hay giúp khách.",
+      "Mời mọi người ghé chơi."
+     ],
+     "quay": [
+      "Đứng quay mặt về phía sáng.",
+      "Dán một chấm nhỏ cạnh ống kính để nhớ nhìn vào đó."
+     ],
+     "loi": "Chào mọi người, mình là {ten}, làm ở {shop} nè!\n\nMỗi ngày mình giúp khách chọn máy, chỉnh máy, rồi chỉ cách chụp ảnh đẹp.\n\nAi cần hỏi gì về điện thoại cứ ghé gặp mình nha!",
+     "caption": "Lần đầu lên hình, mọi người chào mình một câu nha.",
+     "ma": "1"
+    },
+    {
+     "ten": "Một ngày của PG",
+     "ky_nang": "Hình ảnh",
+     "dat": "Có ít nhất bốn cảnh khác nhau, cảnh nào cũng đủ sáng.",
+     "hook": "Một ngày ở quầy OPPO của mình có gì nè!",
+     "nhip": [
+      "Cảnh mở cửa, lau máy trưng bày.",
+      "Cảnh tư vấn hoặc chỉ khách dùng máy.",
+      "Một chuyện vui nhỏ trong ngày.",
+      "Cảnh dọn quầy, chào người xem."
+     ],
+     "quay": [
+      "Quay nhiều cảnh ngắn rải trong ngày.",
+      "Xin phép trước khi quay khách và đồng nghiệp."
+     ],
+     "caption": "Nghề của bạn có giờ nào bận nhất?",
+     "loi": "Một ngày ở quầy OPPO của mình có gì nè!\n\nSáng mình lau máy, bật hết máy trưng bày lên. Rồi khách ghé, người hỏi cách chụp ảnh, người nhờ chỉnh máy giúp.\n\nVui nhất là lúc khách quay lại khoe ảnh vừa chụp.\n\nHôm nào rảnh ghé {shop} chơi với mình nha!",
+     "ma": "2"
+    },
+    {
+     "ten": "Chỉnh chữ to cho ba mẹ",
+     "ky_nang": "Giọng nói",
+     "dat": "Người xem nhìn rõ từng bước và nghe rõ từng câu.",
+     "hook": "Ba mẹ hay đưa điện thoại ra xa để đọc? Chỉnh một chút là xong!",
+     "nhip": [
+      "Đóng vai người đang nheo mắt đọc tin nhắn.",
+      "Vào Cài đặt, tăng cỡ chữ.",
+      "Cho xem trước và sau.",
+      "Nhắc người xem làm giúp ba mẹ tối nay."
+     ],
+     "quay": [
+      "Quay thẳng màn hình, tránh bóng đèn.",
+      "Giữ hình trước và sau cùng một góc."
+     ],
+     "caption": "Tối nay chỉnh giúp ba mẹ liền nha.",
+     "loi": "Ba mẹ hay đưa điện thoại ra xa để đọc? Chỉnh một chút là xong!\n\nBạn vào Cài đặt, tìm phần cỡ chữ, rồi kéo lên tới khi ba mẹ đọc thoải mái.\n\nNhìn nè, trước với sau khác hẳn luôn.\n\nTối nay về chỉnh giúp ba mẹ nha. Không tìm thấy thì ghé {shop}, mình làm giúp!",
+     "ma": "3"
+    },
+    {
+     "ten": "Nói theo ý, không đọc",
+     "ky_nang": "Giọng nói",
+     "dat": "Nói liền một mạch, không nhìn giấy.",
+     "hook": "Hôm nay mình kể một chuyện vui ở quầy nha!",
+     "nhip": [
+      "Chọn một chuyện vui có thật ở quầy.",
+      "Ghi ra ba từ để nhớ, không viết cả câu.",
+      "Nhìn máy quay và kể như kể cho bạn thân."
+     ],
+     "quay": [
+      "Quay ba lần, chọn lần thoải mái nhất.",
+      "Vấp thì nghỉ một giây rồi nói lại cả câu."
+     ],
+     "loi": "",
+     "caption": "Chuyện vui ở quầy hôm nay nè.",
+     "ma": "4"
+    },
+    {
+     "ten": "Xem lại video đầu tiên",
+     "ky_nang": "Hiểu người xem",
+     "dat": "Ghi được một điều đã tốt hơn và một điều cần tập.",
+     "hook": "Xem lại video đầu tiên của mình nè!",
+     "nhip": [
+      "Mở video đầu tiên và video mới nhất.",
+      "Xem cả hai khi tắt tiếng, rồi nghe cả hai khi không nhìn hình.",
+      "Viết một điều tốt hơn, một điều cần tập."
+     ],
+     "quay": [
+      "Bài này không cần đăng. Nếu thích, bạn ghép hai video cạnh nhau để khoe tiến bộ."
+     ],
+     "loi": "",
+     "caption": "",
+     "ma": "5"
+    }
+   ]
   },
   {
-   "ma": "C",
-   "ten": "FishEye và Color Palette",
-   "tu": "2027-01-11",
-   "den": "2027-01-17",
-   "hashtag": [
-    "VNOPPORENO17",
-    "VNOPPORENO17CHALLENGE",
-    "VNCOLOROS17",
-    "RENO17FISHEYE"
-   ],
-   "kich_ban": ""
+   "ten": "Giữ chân người xem",
+   "muc": "Ba giây đầu có lý do để xem tiếp, nội dung gọn và rõ.",
+   "bai": [
+    {
+     "ten": "Máy đầy bộ nhớ thì làm gì",
+     "ky_nang": "Mở đầu",
+     "dat": "Câu đầu nói ngay vấn đề, không chào dài.",
+     "hook": "Máy báo đầy bộ nhớ? Khoan xóa ảnh gia đình!",
+     "nhip": [
+      "Cho xem cảnh máy báo đầy.",
+      "Dọn theo ba chỗ.",
+      "Cho xem dung lượng trước và sau."
+     ],
+     "quay": [
+      "Dùng máy trưng bày để không lộ dữ liệu riêng.",
+      "Quay cận phần dung lượng."
+     ],
+     "caption": "Dọn ba chỗ này trước khi xóa ảnh nha.",
+     "loi": "Máy báo đầy bộ nhớ? Khoan xóa ảnh gia đình!\n\nBạn dọn ba chỗ này trước: video trùng hoặc quay hỏng, ứng dụng lâu không mở, và các file đã tải về.\n\nNhớ xem lại trước khi xóa, rồi dọn luôn mục Đã xóa gần đây.\n\nKhông rành thì ghé {shop}, mình chỉ bạn làm nha!",
+     "ma": "6"
+    },
+    {
+     "ten": "Chụp người đẹp hơn với ba mẹo",
+     "ky_nang": "Hình ảnh",
+     "dat": "Người xem thấy khác biệt giữa ảnh trước và ảnh sau.",
+     "hook": "Cùng một máy, sao người ta chụp đẹp hơn mình? Ba mẹo này nè!",
+     "nhip": [
+      "Cho xem một ảnh chụp chưa đẹp.",
+      "Làm từng mẹo, chụp lại sau mỗi mẹo.",
+      "Đặt ảnh đầu và ảnh cuối cạnh nhau."
+     ],
+     "quay": [
+      "Nhờ đồng nghiệp làm mẫu.",
+      "Đứng chỗ có ánh sáng từ phía trước mặt."
+     ],
+     "caption": "Mẹo nào bạn chưa thử?",
+     "loi": "Cùng một máy, sao người ta chụp đẹp hơn mình? Ba mẹo này nè!\n\nMột, lau ống kính trước khi chụp. Hai, cho người đứng quay mặt về phía sáng. Ba, hạ máy xuống ngang ngực để dáng nhìn cao hơn.\n\nNhìn ảnh đầu với ảnh cuối nè, khác ghê chưa.\n\nMuốn tập thử thì ghé {shop}, mình chụp cùng bạn nha!",
+     "ma": "7"
+    },
+    {
+     "ten": "Một nội dung, hai câu mở đầu",
+     "ky_nang": "Mở đầu",
+     "dat": "Có hai video cùng nội dung, khác ba giây đầu.",
+     "hook": "Cùng một mẹo, bạn thích cách mở đầu nào hơn?",
+     "nhip": [
+      "Chọn một bài bạn đã làm.",
+      "Viết một câu mở đầu bằng câu hỏi, một câu bằng kết quả.",
+      "Quay hai bản, phần sau giữ nguyên.",
+      "Hỏi ba người xem họ thích bản nào."
+     ],
+     "quay": [
+      "Chỉ đổi phần mở đầu, để biết chắc khác nhau là do câu đầu."
+     ],
+     "loi": "",
+     "caption": "",
+     "ma": "8"
+    },
+    {
+     "ten": "Kiểm tra máy mới trước khi về",
+     "ky_nang": "Mở đầu",
+     "dat": "Năm ý nói gọn, không ý nào quá năm giây.",
+     "hook": "Mua máy mới, khoan về vội! Kiểm năm thứ này đã.",
+     "nhip": [
+      "Cầm hộp máy, nói câu mở đầu.",
+      "Kiểm từng thứ, vừa nói vừa chỉ.",
+      "Nhắc giữ hóa đơn và hộp."
+     ],
+     "quay": [
+      "Dùng máy trưng bày hoặc xin phép khách.",
+      "Che số IMEI khi quay cận."
+     ],
+     "caption": "Lưu lại để lúc mua máy nhớ kiểm nha.",
+     "loi": "Mua máy mới, khoan về vội! Kiểm năm thứ này đã.\n\nMột, hộp và phụ kiện đủ chưa. Hai, màn hình có vết gì không. Ba, chụp thử camera trước và sau. Bốn, gọi thử nghe rõ không. Năm, cắm sạc xem máy nhận chưa.\n\nNhớ giữ hóa đơn nha.\n\nỞ {shop}, mình kiểm cùng bạn từng bước luôn!",
+     "ma": "9"
+    },
+    {
+     "ten": "Trả lời một bình luận",
+     "ky_nang": "Hiểu người xem",
+     "dat": "Trả lời thẳng câu hỏi trong mười giây đầu.",
+     "hook": "Có bạn hỏi mình câu này, mình trả lời liền nè!",
+     "nhip": [
+      "Chọn một câu hỏi thật từ bình luận hoặc từ khách.",
+      "Đọc câu hỏi.",
+      "Trả lời ngắn, kèm một cảnh minh họa.",
+      "Mời mọi người hỏi tiếp."
+     ],
+     "quay": [
+      "Che tên người hỏi nếu họ chưa đồng ý.",
+      "Chưa chắc câu trả lời thì hỏi trainer trước."
+     ],
+     "loi": "",
+     "caption": "Còn câu nào bạn muốn hỏi, để lại cho mình nha.",
+     "ma": "10"
+    }
+   ]
   },
   {
-   "ma": "Ba",
-   "ten": "ColorOS 17 mượt mà",
-   "tu": "2027-01-18",
-   "den": "2027-01-31",
-   "hashtag": [
-    "VNOPPORENO17",
-    "VNOPPORENO17CHALLENGE",
-    "VNCOLOROS17",
-    "VNOPPOCOLOROS17"
-   ],
-   "kich_ban": ""
+   "ten": "Tư vấn bằng video",
+   "muc": "Hiểu khách cần gì, giải thích dễ hiểu và trung thực.",
+   "bai": [
+    {
+     "ten": "Chọn máy bằng ba câu hỏi",
+     "ky_nang": "Tư vấn",
+     "dat": "Hỏi nhu cầu trước, chưa vội giới thiệu máy.",
+     "hook": "Chưa biết chọn máy nào? Trả lời mình ba câu thôi!",
+     "nhip": [
+      "Nhìn thẳng máy quay, đặt câu hỏi.",
+      "Mỗi câu hỏi giơ một ngón tay.",
+      "Hỏi người xem câu trả lời, mời bình luận."
+     ],
+     "quay": [
+      "Nói như đang hỏi khách thật.",
+      "Để chữ ba câu hỏi hiện trên màn hình khi dựng."
+     ],
+     "caption": "Trả lời ba câu này, mình gợi ý cho.",
+     "loi": "Chưa biết chọn máy nào? Trả lời mình ba câu thôi!\n\nMột, bạn dùng máy nhiều nhất để làm gì? Hai, bạn thích máy nhỏ gọn hay màn hình lớn? Ba, bạn định dùng mấy năm?\n\nTrả lời xong là thu hẹp được nhiều rồi đó.\n\nBình luận câu trả lời, hoặc ghé {shop} mình tư vấn nha!",
+     "ma": "11"
+    },
+    {
+     "ten": "Chuyển dữ liệu sang máy mới",
+     "ky_nang": "Tư vấn",
+     "dat": "Người chưa biết gì cũng làm theo được.",
+     "hook": "Đổi máy mới mà sợ mất ảnh? Xem cái này trước nha!",
+     "nhip": [
+      "Để máy cũ và máy mới cạnh nhau.",
+      "Nói ba thứ cần chuẩn bị trước.",
+      "Cho xem lúc hai máy đang chuyển.",
+      "Mời ghé shop để được hướng dẫn."
+     ],
+     "quay": [
+      "Dùng máy trưng bày, không dùng dữ liệu của khách.",
+      "Đoạn chờ thì cắt ngắn lại."
+     ],
+     "caption": "Chuẩn bị ba thứ này trước khi đổi máy nha.",
+     "loi": "Đổi máy mới mà sợ mất ảnh? Xem cái này trước nha!\n\nTrước khi chuyển, bạn chuẩn bị ba thứ: sạc đầy cả hai máy, có Wi-Fi ổn định, và nhớ mật khẩu các tài khoản quan trọng.\n\nChuyển xong thì mở thử ảnh, danh bạ, Zalo. Đủ hết rồi hãy xóa máy cũ.\n\nChưa quen thì ghé {shop}, mình chỉ từng bước nha!",
+     "ma": "12"
+    },
+    {
+     "ten": "Gỡ một nỗi lo của khách",
+     "ky_nang": "Tư vấn",
+     "dat": "Nói đúng nỗi lo, rồi đưa một việc cụ thể để khách yên tâm.",
+     "hook": "Nhiều khách hỏi mình: lỡ chọn sai máy thì sao?",
+     "nhip": [
+      "Nêu nỗi lo bằng đúng lời khách hay nói.",
+      "Nói vì sao lo như vậy là bình thường.",
+      "Đưa một việc khách có thể làm ngay để bớt lo."
+     ],
+     "quay": [
+      "Không hứa điều shop chưa xác nhận."
+     ],
+     "loi": "Nhiều khách hỏi mình: lỡ chọn sai máy thì sao?\n\nLo vậy là đúng, vì máy dùng mấy năm lận mà.\n\nCách của mình là: cầm thử, mở đúng ứng dụng bạn hay dùng, chụp thử vài tấm. Thấy hợp rồi hãy quyết.\n\nGhé {shop}, bạn cứ thử thoải mái nha!",
+     "caption": "Bạn lo nhất điều gì khi chọn máy mới?",
+     "ma": "13"
+    },
+    {
+     "ten": "Ba việc bạn có thể nhờ ở quầy",
+     "ky_nang": "Tư vấn",
+     "dat": "Nói rõ ba việc shop của bạn thật sự làm được.",
+     "hook": "Chưa mua máy vẫn ghé được nha, mình giúp ba việc này nè!",
+     "nhip": [
+      "Mở đầu khi đang hỗ trợ một khách tại quầy.",
+      "Kể ba việc, mỗi việc kèm một cảnh ngắn.",
+      "Mời ghé, nhắc tên shop."
+     ],
+     "quay": [
+      "Quay tay thao tác thay vì quay mặt khách.",
+      "Mỗi việc một cảnh, mỗi cảnh ba đến bốn giây."
+     ],
+     "caption": "Ghé quầy nhờ mình giúp mấy việc nhỏ này nha.",
+     "loi": "Chưa mua máy vẫn ghé được nha, mình giúp ba việc này nè!\n\nMột, chỉnh chữ to lên cho dễ đọc. Hai, dọn bớt ảnh trùng cho máy đỡ đầy. Ba, chỉ cách chụp ảnh sao cho đẹp.\n\nMình làm ngay trước mặt bạn, không tự ý mở tin nhắn hay ảnh riêng.\n\nCần gì cứ ghé {shop} gặp mình nha![[ Quầy mở từ {gio_mo} đến {gio_dong}.]]",
+     "ma": "14"
+    },
+    {
+     "ten": "Chuyện thật của một khách",
+     "ky_nang": "Kể chuyện",
+     "dat": "Có mở đầu, khó khăn và kết quả.",
+     "hook": "Có một vị khách làm mình nhớ hoài.",
+     "nhip": [
+      "Khách là ai, cần gì, không nêu tên thật.",
+      "Khó khăn lúc đó.",
+      "Bạn đã giúp thế nào.",
+      "Bạn học được gì."
+     ],
+     "quay": [
+      "Xin phép khách trước, hoặc kể mà không để lộ khách là ai.",
+      "Kể đúng sự thật, không thêm cho hay."
+     ],
+     "loi": "",
+     "caption": "Chuyện nghề làm mình nhớ hoài.",
+     "ma": "15"
+    }
+   ]
   },
   {
-   "ma": "Bb",
-   "ten": "Tính năng OSEE",
-   "tu": "2027-01-18",
-   "den": "2027-01-31",
-   "hashtag": [
-    "VNOPPORENO17",
-    "VNOPPORENO17CHALLENGE",
-    "VNCOLOROS17",
-    "VNOPPOCOLOROS17"
-   ],
-   "kich_ban": ""
+   "ten": "Có dấu ấn riêng",
+   "muc": "Có chủ đề của mình, biết đọc số liệu và chỉ lại được cho người khác.",
+   "bai": [
+    {
+     "ten": "Chọn chủ đề của bạn",
+     "ky_nang": "Hiểu người xem",
+     "dat": "Viết được một câu: \"Mình giúp ai, làm được gì\".",
+     "hook": "Từ hôm nay kênh mình sẽ nói về chủ đề này!",
+     "nhip": [
+      "Xem lại các video đã làm, chọn ba bài bạn thích làm nhất.",
+      "Tìm điểm chung của ba bài.",
+      "Viết câu: mình giúp ai, làm được gì.",
+      "Nói câu đó trước máy quay."
+     ],
+     "quay": [
+      "Chọn điều bạn nói được hoài không chán, đừng chọn chỉ vì đang hot."
+     ],
+     "loi": "",
+     "caption": "",
+     "ma": "16"
+    },
+    {
+     "ten": "Tập 1 của loạt video riêng",
+     "ky_nang": "Kể chuyện",
+     "dat": "Người xem biết sẽ có tập tiếp theo và về chuyện gì.",
+     "hook": "Tập 1 nè! Mỗi tuần mình chỉ bạn một điều.",
+     "nhip": [
+      "Nói tên loạt video.",
+      "Chia sẻ điều đầu tiên.",
+      "Hé lộ tập sau."
+     ],
+     "quay": [
+      "Giữ cùng một góc quay và cùng kiểu mở đầu cho cả loạt."
+     ],
+     "loi": "",
+     "caption": "",
+     "ma": "17"
+    },
+    {
+     "ten": "Tập 2, sửa theo số liệu",
+     "ky_nang": "Hiểu người xem",
+     "dat": "Sửa đúng một điều dựa trên số liệu của tập 1.",
+     "hook": "Tập 2 nè! Lần này mình đổi một chút.",
+     "nhip": [
+      "Mở phần số liệu của tập 1 trong TikTok.",
+      "Xem người xem rời đi ở giây nào.",
+      "Sửa đúng đoạn đó trong tập 2.",
+      "Sau vài ngày, so hai tập."
+     ],
+     "quay": [
+      "Mỗi lần chỉ sửa một điều, để biết cái gì có tác dụng."
+     ],
+     "loi": "",
+     "caption": "",
+     "ma": "18"
+    },
+    {
+     "ten": "Chuyện nghề của mình",
+     "ky_nang": "Kể chuyện",
+     "dat": "Kể được một thay đổi thật của bản thân.",
+     "hook": "Hồi mới vào nghề, mình sợ nhất là…",
+     "nhip": [
+      "Ngày đầu đi làm bạn ra sao.",
+      "Một lần khó khăn.",
+      "Bạn đã thay đổi thế nào.",
+      "Một lời nhắn cho người mới."
+     ],
+     "quay": [
+      "Ngồi chỗ yên tĩnh, nói chậm hơn bình thường."
+     ],
+     "loi": "",
+     "caption": "Bạn nào mới vào nghề, mình gửi bạn video này.",
+     "ma": "19"
+    },
+    {
+     "ten": "Chỉ lại cho một bạn mới",
+     "ky_nang": "Tư vấn",
+     "dat": "Bạn mới làm xong một video nhờ bạn chỉ.",
+     "hook": "Hôm nay mình làm cô giáo, thầy giáo một bữa!",
+     "nhip": [
+      "Chọn một bạn mới ở shop hoặc trong đội.",
+      "Cùng làm bài \"Giới thiệu mình trong 20 giây\".",
+      "Khen một điều, góp ý một điều.",
+      "Hỏi bạn ấy thấy chỗ nào khó nhất."
+     ],
+     "quay": [
+      "Để bạn ấy tự quay, bạn chỉ góp ý."
+     ],
+     "loi": "",
+     "caption": "",
+     "ma": "20"
+    }
+   ]
   }
  ]
 }
