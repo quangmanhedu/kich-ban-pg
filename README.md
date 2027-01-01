@@ -1,11 +1,13 @@
-# Lộ trình của PG
+# 8 tuần làm video
 
-Trang tự rèn luyện cho PG, tách riêng với bài công ty giao: 4 chặng, 20 bài.
+Trang tự rèn cho PG: 8 tuần, mỗi tuần một kỹ năng, hai video và một lần soi lại. Có 9 kiểu video và phần kiểm hình, tiếng ngay trên điện thoại.
 
-Sửa nội dung trong `data/cai-dat.json`: tên chặng, bài, lời tham khảo, tiêu chí "Đạt khi", link video hướng dẫn. Sửa xong khoảng một phút thì trang tự đổi.
+Sửa nội dung trong `data/cai-dat.json`:
+- `tuan`: kỹ năng, ví dụ chưa tốt và tốt hơn, ba mức tự soi, hai video của tuần.
+- `kieu`: các kiểu video và cảnh quay. Thêm kiểu mới thì chép một mục, đổi `ma`.
+- `cap[].qua`: quà của chặng, để trống thì không hiện. Chỉ điền khi đã được duyệt.
+- `video_huong_dan`: link video hướng dẫn.
 
-Quà: điền vào ô `qua` của từng chặng, để trống thì trang không hiện. `qua_can_link` là số link video cần có để xin xét quà. Chỉ điền khi quà đã được duyệt.
-
-Điểm tự chấm và ghi chú chỉ lưu trên điện thoại của từng bạn.
+Dữ liệu của PG và video được kiểm chỉ nằm trên điện thoại của từng bạn.
 
 Kho này công khai. Không đưa vào đây mã nhân viên, số điện thoại, danh sách PG hay video của PG.
