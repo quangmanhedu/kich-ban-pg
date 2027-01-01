@@ -1,0 +1,58 @@
+{
+ "link_nop_video": "https://oppothanhbinh.com/",
+ "video_huong_dan": "",
+ "bai": [
+  {
+   "ma": "A",
+   "ten": "Thiết kế mèo 3D",
+   "tu": "2027-01-03",
+   "den": "2027-01-10",
+   "hashtag": [
+    "VNOPPORENO17",
+    "VNOPPORENO17CHALLENGE",
+    "VNCOLOROS17",
+    "THIETKEMEO3D"
+   ],
+   "kich_ban": "kich-ban-A.json"
+  },
+  {
+   "ma": "C",
+   "ten": "FishEye và Color Palette",
+   "tu": "2027-01-11",
+   "den": "2027-01-17",
+   "hashtag": [
+    "VNOPPORENO17",
+    "VNOPPORENO17CHALLENGE",
+    "VNCOLOROS17",
+    "RENO17FISHEYE"
+   ],
+   "kich_ban": ""
+  },
+  {
+   "ma": "Ba",
+   "ten": "ColorOS 17 mượt mà",
+   "tu": "2027-01-18",
+   "den": "2027-01-31",
+   "hashtag": [
+    "VNOPPORENO17",
+    "VNOPPORENO17CHALLENGE",
+    "VNCOLOROS17",
+    "VNOPPOCOLOROS17"
+   ],
+   "kich_ban": ""
+  },
+  {
+   "ma": "Bb",
+   "ten": "Tính năng OSEE",
+   "tu": "2027-01-18",
+   "den": "2027-01-31",
+   "hashtag": [
+    "VNOPPORENO17",
+    "VNOPPORENO17CHALLENGE",
+    "VNCOLOROS17",
+    "VNOPPOCOLOROS17"
+   ],
+   "kich_ban": ""
+  }
+ ]
+}

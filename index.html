@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Kịch bản quay TikTok</title>
+<style>
+:root{color-scheme:light;--xanh:#0066cc;--chu:#1d1d1f;--mo:#6e6e73;--nen:#f5f5f7;--vien:#d2d2d7}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--nen);color:var(--chu);font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+main{max-width:680px;margin:auto;padding:28px max(16px,env(safe-area-inset-left)) 60px}
+h1{font-size:34px;line-height:1.1;margin:0 0 8px;font-weight:650;text-wrap:balance}
+h2{font-size:21px;margin:36px 0 12px;font-weight:650}
+p{margin:0 0 12px}.mo{color:var(--mo);font-size:15px}
+button,.nut{font:inherit;min-height:48px;border-radius:24px;border:1px solid var(--xanh);background:#fff;color:var(--xanh);padding:10px 20px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.chinh{background:var(--xanh);color:#fff;width:100%}
+:focus-visible{outline:3px solid #0071e3;outline-offset:2px}
+#bai{display:grid;gap:8px}
+#bai button{border-radius:14px;border-color:var(--vien);color:var(--chu);justify-content:space-between;text-align:left;gap:12px}
+#bai button[aria-pressed=true]{border:2px solid var(--xanh)}
+label{display:block;margin:20px 0 6px;font-weight:600}
+input{font:inherit;width:100%;min-height:48px;border:1px solid var(--vien);border-radius:12px;padding:10px 14px;background:#fff;color:inherit}
+ol{list-style:none;margin:0;padding:0;background:#fff;border-radius:18px}
+ol li{padding:16px 18px;border-top:1px solid #e8e8ed}ol li:first-child{border:0}
+ol b{display:flex;justify-content:space-between;gap:12px;font-size:15px;color:var(--mo);font-weight:600;margin-bottom:4px}
+.hang{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+#the{background:#fff;border-radius:14px;padding:14px 18px;overflow-wrap:anywhere}
+.buoc{background:none;counter-reset:b}.buoc li{counter-increment:b;padding:10px 0 10px 40px;border:0;position:relative}
+.buoc li::before{content:counter(b);position:absolute;left:0;top:9px;width:28px;height:28px;border-radius:50%;background:var(--chu);color:#fff;display:grid;place-items:center;font-size:15px}
+#doc{border:0;padding:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#000;color:#fff}
+#doc[open]{display:grid;grid-template-rows:auto 1fr auto;padding:20px}
+#doc p{font-size:clamp(28px,8vw,48px);line-height:1.3;align-self:center;margin:0;overflow:auto;max-height:100%}
+#doc button{background:#272729;color:#fff;border-color:#555}
+#bao{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--chu);color:#fff;border-radius:24px;padding:10px 20px;opacity:0;pointer-events:none}#bao.hien{opacity:1}
+[hidden]{display:none!important}
+</style></head><body><main>
+<h1>Kịch bản quay TikTok</h1>
+<p>Chọn bài, lấy lời, quay rồi nộp video. Mỗi video khoảng 35–40 giây.</p>
+<h2>Chọn bài</h2><div id="bai"></div>
+<section id="co">
+<label for="shop">Tên cửa hàng của bạn</label><input id="shop" autocomplete="off" placeholder="Ví dụ: FPT Shop 161 Phố Môi">
+<h2>Lời của bạn</h2><ol id="loi"></ol>
+<p class="mo" style="margin-top:12px">Bạn có thể nói theo cách của mình, miễn là giữ ý chính. Không nói giá, ngày bán, và không so sánh với hãng khác.</p>
+<button class="chinh" id="quay">Mở chữ lớn để đọc khi quay</button>
+<div class="hang"><button id="doi">Đổi lời khác</button><button id="chep">Chép lời</button></div>
+</section>
+<p id="chua" hidden style="margin-top:20px">Bài này chưa có kịch bản. Bạn quay lại sau nhé.</p>
+<h2>Hashtag khi đăng</h2><div id="the"></div><button id="chepThe" style="margin-top:12px">Chép hashtag</button>
+<h2>Quay xong thì nộp</h2>
+<ol class="buoc"><li>Mở app, vào mục TikTok.</li><li>Bấm <strong>Video Raw</strong> và tải video tự quay lên. Đặt tên theo ngày và số thứ tự, ví dụ 0301_01.</li><li>Khi có bản dựng, bấm <strong>Video Edited</strong> để tải về rồi đăng TikTok kèm hashtag ở trên.</li></ol>
+<a class="nut chinh" id="nop" target="_blank" rel="noopener">Mở app để nộp video</a>
+<div id="hd" hidden style="margin-top:12px"><a class="nut" id="hdLink" target="_blank" rel="noopener" style="width:100%">Xem video hướng dẫn</a></div>
+</main>
+<dialog id="doc" aria-label="Chữ lớn để đọc khi quay"><div style="display:flex;justify-content:space-between;align-items:center"><span id="docTen"></span><button id="dong">Đóng</button></div><p id="docLoi"></p><div class="hang"><button id="truoc">Phần trước</button><button id="sau">Phần sau</button></div></dialog>
+<div id="bao" role="status"></div>
+<script>{
+const $=(i)=>document.getElementById(i),N=new Date(),nay=[N.getFullYear(),String(N.getMonth()+1).padStart(2,'0'),String(N.getDate()).padStart(2,'0')].join('-');
+const nho=(k,v)=>{try{if(v===undefined)return localStorage.getItem('kb_'+k);localStorage.setItem('kb_'+k,v)}catch{return null}};
+const lay=(f)=>fetch('data/'+f,{cache:'no-cache'}).then((r)=>{if(!r.ok)throw Error(f);return r.json()});
+const ngay=(s)=>s.slice(8)+'/'+s.slice(5,7),GIO=['0–6 giây','6–14 giây','14–23 giây','23–32 giây','32–37 giây'];
+let C,B,K=null,bo=null,vt=0,hen;
+const bao=(t)=>{$('bao').textContent=t;$('bao').classList.add('hien');clearTimeout(hen);hen=setTimeout(()=>$('bao').classList.remove('hien'),1800)};
+const chep=async(t,ok)=>{try{await navigator.clipboard.writeText(t);bao(ok)}catch{bao('Máy không cho chép. Bạn giữ tay vào chữ để chép.')}};
+const phan=()=>[['Mở đầu, bạn nói trước máy',K.mo_dau],...K.phan.map((p,i)=>[p.ten,p.loi[bo[i]]]),['Kết, quay tại cửa hàng',K.ket.replace('{shop}',$('shop').value.trim()||'cửa hàng')]];
+const ve=()=>{$('loi').replaceChildren(...phan().map(([t,l],i)=>{const li=document.createElement('li'),b=document.createElement('b'),x=document.createElement('span'),y=document.createElement('span'),d=document.createElement('div');x.textContent=`Phần ${i+1}. ${t}`;y.textContent=GIO[i];y.style.flex='none';b.append(x,y);d.textContent=l;li.append(b,d);return li}))};
+// không lặp lại bộ đã xem cho tới khi hết
+const boc=()=>{const k='xem_'+B.ma;let da=[];try{da=JSON.parse(nho(k)||'[]')}catch{}let con=K.bo.map((_,i)=>i).filter((i)=>!da.includes(i));if(!con.length){da=[];con=K.bo.map((_,i)=>i)}const i=con[Math.floor(Math.random()*con.length)];nho(k,JSON.stringify([...da,i]));nho('bo_'+B.ma,i);bo=K.bo[i]};
+const chon=async(b)=>{B=b;K=null;[...$('bai').children].forEach((n)=>n.setAttribute('aria-pressed',n.dataset.ma===b.ma));$('the').textContent=b.hashtag.map((h)=>'#'+h).join(' ');
+ if(b.kich_ban)try{const k=await lay(b.kich_ban);if(B!==b)return;K=k}catch{bao('Chưa tải được kịch bản. Bạn kiểm tra mạng rồi tải lại trang.')}
+ $('co').hidden=!K;$('chua').hidden=!!b.kich_ban;if(K){const c=nho('bo_'+b.ma);if(c!=null&&K.bo[c])bo=K.bo[c];else boc();ve()}};
+const doc=()=>{const p=phan();$('docTen').textContent=`Phần ${vt+1}/${p.length}`;$('docLoi').textContent=p[vt][1];$('truoc').disabled=!vt;$('sau').textContent=vt===p.length-1?'Xong':'Phần sau'};
+$('doi').onclick=()=>{boc();ve();bao('Đã đổi lời')};$('chep').onclick=()=>chep(phan().map((p)=>p[1]).join('\n\n'),'Đã chép lời');$('chepThe').onclick=()=>chep($('the').textContent,'Đã chép hashtag');
+$('shop').value=nho('shop')||'';$('shop').oninput=()=>{nho('shop',$('shop').value);if(K)ve()};
+$('quay').onclick=()=>{vt=0;doc();$('doc').showModal()};$('dong').onclick=()=>$('doc').close();$('truoc').onclick=()=>{vt--;doc()};$('sau').onclick=()=>{if(vt===4)return $('doc').close();vt++;doc()};
+lay('cai-dat.json').then((c)=>{C=c;$('nop').href=c.link_nop_video;if(/^https:/.test(c.video_huong_dan)){$('hd').hidden=false;$('hdLink').href=c.video_huong_dan}
+ $('bai').replaceChildren(...c.bai.map((b)=>{const n=document.createElement('button'),t=document.createElement('span'),d=document.createElement('span');n.dataset.ma=b.ma;t.textContent=b.ten;d.textContent=ngay(b.tu)+' – '+ngay(b.den);d.className='mo';d.style.flex='none';n.append(t,d);n.onclick=()=>chon(b);return n}));
+ return chon(c.bai.find((b)=>b.tu<=nay&&nay<=b.den)||c.bai.find((b)=>b.tu>nay)||c.bai[c.bai.length-1])}).catch(()=>{$('co').hidden=true;$('bai').textContent='Chưa tải được trang. Bạn kiểm tra mạng rồi tải lại.'});
+}</script></body></html>
