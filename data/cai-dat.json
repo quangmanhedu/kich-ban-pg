@@ -19,6 +19,7 @@
   {
    "ten": "Lên hình tự nhiên",
    "muc": "Quay được, nghe rõ, nhìn vào ống kính mà không ngại.",
+   "qua": "",
    "bai": [
     {
      "ten": "Giới thiệu mình trong 20 giây",
@@ -116,6 +117,7 @@
   {
    "ten": "Giữ chân người xem",
    "muc": "Ba giây đầu có lý do để xem tiếp, nội dung gọn và rõ.",
+   "qua": "",
    "bai": [
     {
      "ten": "Máy đầy bộ nhớ thì làm gì",
@@ -213,6 +215,7 @@
   {
    "ten": "Tư vấn bằng video",
    "muc": "Hiểu khách cần gì, giải thích dễ hiểu và trung thực.",
+   "qua": "",
    "bai": [
     {
      "ten": "Chọn máy bằng ba câu hỏi",
@@ -310,6 +313,7 @@
   {
    "ten": "Có dấu ấn riêng",
    "muc": "Có chủ đề của mình, biết đọc số liệu và chỉ lại được cho người khác.",
+   "qua": "",
    "bai": [
     {
      "ten": "Chọn chủ đề của bạn",
@@ -402,5 +406,6 @@
     }
    ]
   }
- ]
+ ],
+ "qua_can_link": 3
 }
